@@ -29,6 +29,7 @@ tags: [부팅안됨, 화면안나옴, 램재장착, 비프음, 조립PC]
     나옴"(dual-monitor-one-blank)과 증상 구분 명시.
   - 금액 미기재. "직접 써본" 류 없음. 쿠팡 링크 없음 (adsenseReview).
   - 전수 점검(2026-11-20): 정독. 이상 없음 — 릴레이 구조 · 바깥→안쪽 격리 · 비프음/LED 설명서 기준 · 스탠드오프 FAQ 그대로. 링크 대상(boot-beep-once · motherboard-debug-led · cooler-screw-torque · gpu-not-detected) 내용 확인.
+  - 2바퀴 점검(2026-11-30): 정독. 이상 없음 — 결론표/정리 일치 · 1~4단계 · F 모델 서술이 11/29 고친 cpu-f-model 과 어긋나지 않음(내장 없음 사실만).
 -->
 
 전원 버튼을 누르면 **팬도 돌고, LED도 들어오고, 소리도 나는데 —
