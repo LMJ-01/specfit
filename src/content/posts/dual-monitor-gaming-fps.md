@@ -25,6 +25,7 @@ tags: [듀얼모니터, 게임프레임, 프레임드랍, GPU, 모니터두대]
     (막대는 수치 아님, 캡션 명시). 본문 결론 표와 1:1.
   - 금액 미기재. 쿠팡 링크 없음 (adsenseReview).
   - 전수 점검(2026-11-19): 정독. 이상 없음 — 출력은 가벼운 일 · 보조 화면 일 · 전/후 비교 판정 · 혼용 스터터 hedge 그대로. 링크 대상(igpu-dual-monitor 카드+내장 FAQ · game-recording-fps-drop · game-fullscreen-borderless · monitor-mixed-refresh) 내용 확인.
+  - 2바퀴 점검(2026-11-29): 정독. 이상 없음 — 결론표/정리 일치 · '출력은 가벼운 일'이 igpu-dual-monitor 와 같음 · 주사율 혼용 FAQ가 high-refresh-rate-coding 과 어긋나지 않음.
 -->
 
 [모니터를 두 대로 늘리려는](/posts/dual-monitor-vs-single.html)
