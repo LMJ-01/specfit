@@ -34,6 +34,7 @@ tags: [듀얼모니터, 모니터끄기, 보조모니터, 디스플레이설정,
   - 금액 미기재. "직접 써본" 류 없음. 쿠팡 링크 없음 (adsenseReview).
   - 전수 점검(2026-11-21): 정독. 이상 없음 — 전원 버튼=실종 처리 · 디스플레이 설정 정답 경로 · Win+P · 안 보이는 창 FAQ 그대로. 링크 대상(game-wrong-monitor · monitor-sleep-window-move · laptop-clamshell-mode) 내용 확인.
   - 교차 연결(2026-11-23): FAQ "단축키로 빠르게 전환" 끝 → dual-monitor-one-blank 새 FAQ(Win+P 확인) 상호.
+  - 2바퀴 점검(2026-12-01): 정독. 이상 없음 — 결론표/정답 경로/정리 일치 · FAQ "완화책 사다리"가 monitor-sleep-window-move 사다리(화면 보호기 우회·배치 도구·드라이버)와 일치.
 -->
 
 게임을 켜거나 영화를 틀 때, 옆의 보조 모니터가 갑자기 거슬립니다.
