@@ -26,6 +26,7 @@ tags: [우클릭메뉴, 윈도우11, 더많은옵션, 복사붙여넣기, 파일
     특정 압축 프로그램 제품명 없음. 금액 미기재. "직접 써본" 류 없음. 쿠팡 링크 없음 (adsenseReview).
   - 인바운드(2026-11-13): stuck-modifier-key 형제 증상 Shift · desktop-icons-missing FAQ.
   - 전수 점검(2026-11-24): 정독. 이상 없음 — 지워진 게 아니라 자리 이동 · 아이콘 줄 · 더 많은 옵션 · Shift+우클릭/Shift+F10 · 긴 메뉴에도 없으면 다른 문제 그대로. 링크 대상(stuck-modifier-key Shift · desktop-icons-missing 보기 · cursor-moves-no-click) 내용 확인.
+  - 2바퀴 점검(2026-12-04): 정독. 이상 없음 — 아이콘 줄(버전별 글자 표시 hedge)·더 많은 옵션·Shift+우클릭/Shift+F10·정리 1~5 일치 · 레지스트리 처방은 범위 밖 유지.
 -->
 
 윈도우 11에서 파일을 우클릭했더니 메뉴가 **짧아졌습니다.** 늘 쓰던 **복사**, **잘라내기**,
