@@ -27,6 +27,7 @@ tags: [Ollama, 로컬LLM, 한국어, 시스템프롬프트, Modelfile]
   - 교차 연결: ollama-context-length 잘림 증상 문단 → 이 글 · ollama-install-guide "잘 안 될 때"
     FAQ 신설 → 이 글(상호).
   - 금액 미기재. "직접 써본" 류 없음. 쿠팡 링크 없음 (adsenseReview).
+  - 2바퀴 점검(2026-12-04): 정독. 이상 없음 — "언제 바뀌나" 표 세 줄·원인 ①~③·처방 ①~④·FAQ 3 일치 · 시스템 프롬프트 유지 서술 "버전에 따라" hedge 유지 · 링크 대상(ollama-context-length·ollama-minimum-spec·vram-8gb-tips) 그대로.
 -->
 
 한국어로 또박또박 물었는데 **답은 영어로** 옵니다. 다시 한국어로 물어도
