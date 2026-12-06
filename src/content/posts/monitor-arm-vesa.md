@@ -36,6 +36,7 @@ affiliate: true
   - 교차 연결(2026-11-02): 4절 끝 → coding-monitor-resolution 크기 절(상호 완성).
   - 전수 점검(2026-11-18): 정독. 수정 1 — 글 끝 번호 깨짐("…조이지 않기. 5. 6.")을 문단으로 정리. VESA 표(MIS-D/E/F · M4/M6) · 무게 표(vertical-monitor-coding 과 같은 값) · 하중 하한 서술 그대로.
   - 2바퀴 점검(2026-11-27): 정독. 수정 2 — 서두 "확인할 것은 넷"·맺음말 "네 가지"와 FAQ·맺음말의 "간격은 세 조건 중 하나"가 엇갈림 → FAQ는 "네 조건 중 하나(하중·책상 고정·나사 길이가 남음)", 맺음말은 "VESA 간격과 나사"로. VESA 표 · 무게 표(vertical-monitor-coding 4~7kg 일치) · 120cm(dual-monitor-vs-single 일치) · 하중 하한 서술 그대로.
+  - 3바퀴 점검(2026-12-07): 정독. 이상 없음 — 서두 '세 가지(간격 외)' + VESA = '넷'·FAQ '네 조건 중 하나'·맺음말 네 가지 일치, VESA 표(MIS-D/E/F · M4/M6) · 27인치 4~7kg(vertical-monitor-coding 일치) · 120cm(dual-monitor-vs-single 일치) 유지. PC 내부 작업 아님.
 -->
 
 [세로 모니터 글](/posts/vertical-monitor-coding.html)에서 스탠드가 안 돌아가면
