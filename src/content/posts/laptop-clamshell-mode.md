@@ -28,6 +28,7 @@ tags: [클램셸, 노트북거치대, 외부모니터, 노트북발열, 데스�
     ② 맥 클램셸 전원 조건: 어댑터 대신 USB-C 충전 모니터도 된다는 안내 반영(애플 공식 문서 원문은 이번 검색에서 직접 못 봄 — 다수 정리 일치, "일반적인 안내" hedge).
     링크 확인: laptop-keyboard-skin(키보드면 통로) · laptop-wifi-not-connecting(절전 깨어남 FAQ) · dual-monitor-turn-off-one(Win+Shift 화살표) · diy-nas-vs-prebuilt(남는 노트북 FAQ) 대상 내용 있음.
   - 2바퀴 점검(2026-11-28): 정독. 이상 없음 — 결론표/정리 일치 · 발열 구조(바닥 흡기 → 힌지 배기)가 laptop-thermal-throttling 과 어긋나지 않음 · 11/19 윈도우 11 경로·맥 전원 hedge 유지.
+  - 3바퀴 점검(2026-12-08): 정독. 이상 없음 — 결론표·정리 5줄 일치, 윈도우 11 경로·맥 전원 hedge(11/19) · 발열 구조가 laptop-thermal-throttling 과 어긋나지 않음.
 -->
 
 외부 모니터, 키보드, 마우스를 다 갖추고 나면 노트북 본체는 화면
