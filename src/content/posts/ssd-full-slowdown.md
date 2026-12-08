@@ -29,6 +29,7 @@ tags: [SSD, 용량관리, SLC캐시, 저장장치, 쓰기속도]
   - 금액 미기재. 쿠팡 링크 없음 (adsenseReview). 2TB NVMe = 링크 후보.
   - 전수 점검(2026-11-19): 정독. 이상 없음 — 지우고-쓰기 · SLC 캐시 · 1~2할 통설 hedge · 저장소 화면 경로 그대로. 링크 대상(dev-backup-strategy SSD 보관 · ssd-partition · game-install-ssd-hdd) 내용 확인.
   - 2바퀴 점검(2026-11-29): 정독. 이상 없음 — 결론표/정리 일치 · '1~2할 여유'가 nvme-vs-sata '80% 넘게 채우면 느려짐'과 같은 범위 · 쓰기 증폭 서술이 ssd-tbw-lifespan 과 같음.
+  - 3바퀴 점검(2026-12-08): 정독. 이상 없음 — 결론표·정리 일치, 지우고-쓰기 · SLC 캐시 · 1~2할 통설 hedge · 쓰기 증폭이 ssd-tbw-lifespan 과 같음.
 -->
 
 SSD 용량이 빨간 줄에 가까워지면 다들 같은 걸 검색합니다 —
