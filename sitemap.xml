@@ -16,6 +16,7 @@
   <url><loc>https://specfit.kr/disclosure.html</loc><priority>0.3</priority></url>
   <url><loc>https://specfit.kr/privacy.html</loc><priority>0.3</priority></url>
   <url><loc>https://specfit.kr/terms.html</loc><priority>0.3</priority></url>
+  <url><loc>https://specfit.kr/posts/dns-change-speed.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/ollama-answers-in-english.html</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/taskbar-not-hiding.html</loc><lastmod>2026-11-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/mouse-wheel-autoscroll.html</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
@@ -140,11 +141,11 @@
   <url><loc>https://specfit.kr/posts/pc-on-desk.html</loc><lastmod>2026-11-21</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/pc-power-strip.html</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/pc-slow-until-reboot.html</loc><lastmod>2026-10-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://specfit.kr/posts/website-not-loading.html</loc><lastmod>2026-09-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://specfit.kr/posts/website-not-loading.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/dual-monitor-mouse-escape.html</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/dual-monitor-one-blank.html</loc><lastmod>2026-11-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/game-stutter-fps.html</loc><lastmod>2026-11-20</lastmod><priority>0.8</priority></url>
-  <url><loc>https://specfit.kr/posts/internet-download-speed.html</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://specfit.kr/posts/internet-download-speed.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/laptop-water-spill.html</loc><lastmod>2026-11-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/pc-always-on.html</loc><lastmod>2026-10-13</lastmod><priority>0.8</priority></url>
   <url><loc>https://specfit.kr/posts/pc-boot-no-display.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>

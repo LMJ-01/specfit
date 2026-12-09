@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DNS 바꾸면 인터넷이 빨라지나 — 빨라지는 건 주소 찾기뿐입니다 | 스펙핏</title>
+<meta name="description" content="공개 DNS로 바꾸면 인터넷이 빨라진다는 말이 돕니다. DNS는 사이트 이름을 주소로 바꿔 주는 주소록이라, 바뀌는 건 접속 첫머리의 주소 찾기뿐이고 내려받는 속도는 그대로입니다. 바꿔서 값을 하는 경우와 오히려 손해 보는 경우, 바꾼다면 확인할 순서를 정리했습니다.">
+<link rel="canonical" href="https://specfit.kr/posts/dns-change-speed.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="스펙핏">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="DNS 바꾸면 인터넷이 빨라지나 — 빨라지는 건 주소 찾기뿐입니다 | 스펙핏">
+<meta property="og:description" content="공개 DNS로 바꾸면 인터넷이 빨라진다는 말이 돕니다. DNS는 사이트 이름을 주소로 바꿔 주는 주소록이라, 바뀌는 건 접속 첫머리의 주소 찾기뿐이고 내려받는 속도는 그대로입니다. 바꿔서 값을 하는 경우와 오히려 손해 보는 경우, 바꾼다면 확인할 순서를 정리했습니다.">
+<meta property="og:url" content="https://specfit.kr/posts/dns-change-speed.html">
+<meta property="og:image" content="https://specfit.kr/assets/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="naver-site-verification" content="1b06651a0659fc53f8131d626ea5cd2323c0a9ca">
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="스펙핏" href="/feed.xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"DNS 바꾸면 인터넷이 빨라지나 — 빨라지는 건 주소 찾기뿐입니다","description":"공개 DNS로 바꾸면 인터넷이 빨라진다는 말이 돕니다. DNS는 사이트 이름을 주소로 바꿔 주는 주소록이라, 바뀌는 건 접속 첫머리의 주소 찾기뿐이고 내려받는 속도는 그대로입니다. 바꿔서 값을 하는 경우와 오히려 손해 보는 경우, 바꾼다면 확인할 순서를 정리했습니다.","datePublished":"2026-12-09","dateModified":"2026-12-09","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/dns-change-speed.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"네트워크","item":"https://specfit.kr/network.html"},{"@type":"ListItem","position":3,"name":"DNS 바꾸면 인터넷이 빨라지나 — 빨라지는 건 주소 찾기뿐입니다","item":"https://specfit.kr/posts/dns-change-speed.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"게임 핑이 줄어드나요","acceptedAnswer":{"@type":"Answer","text":"대개 아닙니다 — 핑은 내 컴퓨터와 게임 서버 사이를 오가는 시간이고, DNS는 접속하는 순간 주소를 한 번 찾아 줄 뿐 게임 중에는 끼지 않습니다. 핑이 튀는 문제는 핑 변동 판정의 갈래(무선·회선·서버)를 보는 편이 맞습니다."}},{"@type":"Question","name":"어느 공개 DNS가 제일 빠른가요","acceptedAnswer":{"@type":"Answer","text":"정답 하나가 없습니다 — 내 위치와 회선에서 어느 서버가 가깝냐에 따라 순위가 바뀌어서, 남의 측정표가 내 집의 답이 아닙니다. 위 확인 순서의 1번과 5번처럼, 내 환경에서 재 보고 고르는 것이 유일하게 맞는 방법입니다."}},{"@type":"Question","name":"바꿨더니 인터넷이 아예 안 돼요","acceptedAnswer":{"@type":"Answer","text":"대개 주소를 잘못 넣은 경우입니다 — 이름을 주소로 못 바꾸니 모든 사이트가 안 열립니다. 넣은 주소를 다시 확인하거나, 설정을 자동으로 받기로 되돌리면 바로 돌아옵니다. 공유기에서 바꿨다면 공유기 쪽 설정을 되돌리세요."}},{"@type":"Question","name":"보안이나 개인정보 때문에 바꾸는 사람도 있던데요","acceptedAnswer":{"@type":"Answer","text":"그런 이유로 바꾸는 경우도 있습니다 — 어느 회사의 주소록을 쓰느냐에 따라 내가 어떤 사이트 이름을 물었는지 아는 쪽이 달라지기 때문입니다. 다만 이건 속도와는 다른 질문이라, 이 글의 판정(속도는 그대로)과 따로 생각하면 됩니다."}},{"@type":"Question","name":"공유기를 재부팅하면 DNS 문제도 풀리나요","acceptedAnswer":{"@type":"Answer","text":"공유기가 주소 찾기를 대신해 주는 구성이 많아서, 공유기에 쌓인 문제로 주소 찾기가 굼뜬 경우라면 재부팅이 먼저 듣는 경우가 있습니다. DNS를 바꾸기 전에 해 볼 공짜 처방입니다."}}]}</script>
+</head>
+<body class="is-post">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <span class="brand-name">스펙핏</span>
+      <span class="brand-tag">내 조건에 맞는 스펙</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/posts/local-llm-start-guide.html">처음이신가요</a>
+      <a href="/tools/vram.html">VRAM 계산기</a>
+      <a href="/gpu.html">GPU</a>
+      <a href="/laptop.html">노트북</a>
+      <a href="/monitor.html">모니터</a>
+      <a href="/memory.html">메모리·스토리지</a>
+      <a href="/desktop.html">본체</a>
+      <a href="/input.html">키보드·마우스</a>
+      <a href="/windows.html">윈도우·소리</a>
+      <a href="/minipc.html">미니PC</a>
+      <a href="/network.html">네트워크</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="밝기 전환" data-theme-toggle>
+      <span aria-hidden="true">◐</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+<article class="post">
+  <nav class="breadcrumb" aria-label="현재 위치">
+    <a href="/">홈</a>
+    <span aria-hidden="true">›</span><a href="/network.html">네트워크</a>
+    <span aria-hidden="true">›</span><a href="/network.html#s-internet">인터넷 속도·끊김</a>
+  </nav>
+
+  <header class="post-head">
+    <h1>DNS 바꾸면 인터넷이 빨라지나 — 빨라지는 건 주소 찾기뿐입니다</h1>
+    <p class="post-meta">
+      <time datetime="2026-12-09">2026년 12월 9일</time>
+      
+    </p>
+  </header>
+
+  
+
+  <div class="post-body">
+<p>인터넷이 굼뜰 때 자주 듣는 처방이 있습니다 — <strong>&quot;DNS를 공개 DNS로
+바꿔 봐, 빨라져.&quot;</strong> 설정 몇 칸만 고치면 된다니 해 볼 만해 보이고,
+실제로 &quot;빨라졌다&quot;는 후기와 &quot;아무 차이 없다&quot;는 후기가 같이 돕니다.</p>
+<p>둘 다 사실인 이유가 있습니다. <strong>DNS는 인터넷의 길이 아니라
+주소록</strong>이라서, 바꿔서 달라지는 건 접속 맨 앞의 <strong>주소 찾기</strong>뿐이고
+그 뒤에 데이터를 내려받는 속도는 그대로입니다. 그래서 주소 찾기가
+문제였던 사람에게는 효과가 있고, 아닌 사람에게는 없습니다.</p>
+<h2 id="결론부터">결론부터</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>질문</th><th>답</th></tr></thead>
+<tbody>
+<tr><td>바꾸면 다운로드가 빨라지나</td><td><strong>아닙니다</strong> — 내려받는 속도는 회선·공유기·서버가 정합니다</td></tr>
+<tr><td>그럼 뭐가 달라지나</td><td><strong>사이트에 처음 들어갈 때의 주소 찾기</strong>입니다 — 대개 아주 짧은 구간입니다</td></tr>
+<tr><td>바꿔서 확실히 값을 하는 경우</td><td><strong>특정 사이트 주소를 못 찾을 때</strong>, 통신사 DNS가 말썽일 때</td></tr>
+<tr><td>오히려 손해 볼 수도 있나</td><td>있습니다 — 큰 서비스가 <strong>더 먼 서버로 안내</strong>하는 경우가 보고됩니다</td></tr>
+<tr><td>해 봐도 되나</td><td>됩니다 — 대신 <strong>바꾸기 전후를 재 보고</strong>, 차이 없으면 되돌려도 그만입니다</td></tr>
+</tbody>
+</table></div>
+<h2 id="dns가-하는-일-주소록이지-도로가-아닙니다">DNS가 하는 일 — 주소록이지 도로가 아닙니다</h2>
+<p>인터넷의 기계들은 이름이 아니라 <strong>숫자 주소</strong>로 서로를 찾습니다.
+그래서 브라우저에 사이트 이름을 치면 맨 먼저 DNS 서버에 &quot;이 이름의
+주소가 뭐야?&quot;를 묻고, 답을 받은 다음에야 그 주소의 서버와 직접
+이야기를 시작합니다.</p>
+<p>여기서 중요한 사실 하나 — <strong>실제 데이터(영상·파일·페이지 내용)는
+DNS 서버를 지나지 않습니다.</strong> DNS는 주소만 알려 주고 빠지고, 데이터는
+내 회선 → 공유기 → 상대 서버의 길로 오갑니다. 주소록을 다른 회사
+것으로 바꿔도 <strong>도로는 그대로</strong>인 셈입니다.</p>
+<p>게다가 한 번 찾은 주소는 컴퓨터와 브라우저가 <strong>한동안 기억</strong>해 둡니다.
+자주 가는 사이트라면 주소 찾기 자체를 건너뛰는 경우가 많아서,
+DNS를 바꿔도 체감할 구간이 더 줄어듭니다.</p>
+<figure class="fig">
+<svg viewBox="0 0 640 218" width="640" height="218" role="img" aria-label="DNS 변경과 접속 시간">
+<title>DNS 변경과 접속 시간</title>
+<text x="24" y="24" fill="var(--fg)" font-size="12.5" font-weight="600">접속 한 번의 시간 — DNS가 쥔 건 맨 앞의 짧은 칸뿐입니다</text><text x="100" y="67" fill="var(--fg)" font-size="9" font-weight="700" text-anchor="end">통신사 DNS</text><rect x="110" y="54" width="26" height="20" fill="var(--accent)" rx="3"/><text x="142" y="48" fill="var(--accent)" font-size="7.6">주소 찾기</text><rect x="140" y="54" width="476" height="20" fill="var(--bg-soft)" rx="3" stroke="var(--border)"/><text x="378" y="68" fill="var(--fg)" font-size="8.4" text-anchor="middle">내려받기 — 회선 · 공유기 · 상대 서버가 정하는 칸</text><text x="100" y="111" fill="var(--fg)" font-size="9" font-weight="700" text-anchor="end">공개 DNS</text><rect x="110" y="98" width="18" height="20" fill="var(--accent)" rx="3"/><text x="134" y="92" fill="var(--accent)" font-size="7.6">주소 찾기</text><rect x="132" y="98" width="484" height="20" fill="var(--bg-soft)" rx="3" stroke="var(--border)"/><text x="374" y="112" fill="var(--fg)" font-size="8.4" text-anchor="middle">내려받기 — 회선 · 공유기 · 상대 서버가 정하는 칸</text><text x="110" y="138" fill="var(--fg-muted)" font-size="8.4">바꿔서 달라지는 건 앞 칸의 길이뿐 — 뒤 칸은 그대로입니다</text><rect x="24" y="152" width="592" height="52" fill="var(--bg-soft)" rx="6" stroke="var(--border)"/><text x="36" y="170" fill="var(--fig-fit)" font-size="8.4" font-weight="700">자주 가는 사이트는 앞 칸조차 없음 — 한 번 찾은 주소를 컴퓨터·브라우저가 기억(캐시)</text><text x="36" y="190" fill="var(--fig-over)" font-size="8.4">반대로 큰 서비스가 더 먼 서버로 안내하면 뒤 칸이 길어질 수도 있음(경우가 있다는 보고)</text>
+</svg>
+<figcaption>사이트에 접속할 때 DNS는 맨 앞에서 이름을 주소로 바꿔 주는 짧은 구간만 맡고, 실제 데이터를 내려받는 긴 구간은 회선과 공유기, 상대 서버가 정합니다. DNS를 바꾸면 앞 구간의 길이만 달라지고, 자주 가는 사이트는 주소를 기억해 두므로 앞 구간 자체가 없는 경우가 많습니다. 칸 길이는 개념을 보여 주기 위한 것이며 측정값이 아닙니다.</figcaption>
+</figure>
+<h2 id="빨라질-수-있는-것과-그대로인-것">빨라질 수 있는 것과 그대로인 것</h2>
+<p><strong>그대로인 것 — 대부분의 &quot;느리다&quot;는 여기 속합니다</strong></p>
+<ul>
+<li><strong>다운로드 속도</strong> — 게임 설치, 파일 받기, 속도 측정 사이트의
+숫자는 회선과 집 안 장비가 정합니다. 느리다면 DNS가 아니라
+<a href="/posts/internet-download-speed.html">다운로드 속도의 관문 순서</a>를
+탈 차례입니다</li>
+<li><strong>영상 끊김·화질 저하</strong> — 영상은 받는 도중의 속도 문제라 주소
+찾기와 무관합니다. 저녁에만 그렇다면
+<a href="/posts/internet-slow-at-night.html">혼잡 시간대 갈래</a>입니다</li>
+<li><strong>와이파이가 약한 방</strong> — 전파의 문제라 DNS로는 안 풀립니다 —
+<a href="/posts/desktop-wifi-vs-lan.html">유선과 와이파이의 구조 차이</a>가 그쪽입니다</li>
+</ul>
+<p><strong>빨라질 수 있는 것 — 주소 찾기가 병목이었던 경우</strong></p>
+<ul>
+<li><strong>처음 가는 사이트가 한참 &quot;연결 중&quot;으로 멈췄다가 열린다</strong> — 지금
+쓰는 DNS 서버의 응답이 느리거나 불안정한 경우라면, 바꾸고 나서
+첫 접속이 시원해질 수 있습니다</li>
+<li><strong>특정 사이트만 주소를 못 찾는다</strong> — 이건 속도라기보다 &quot;안 열림&quot;
+문제인데, DNS 변경이 정확히 처방인 경우입니다 —
+<a href="/posts/website-not-loading.html">특정 사이트만 안 열릴 때의 층 판정</a>에서
+집 회선 층의 두 번째 처방이 이것입니다</li>
+</ul>
+<h2 id="바꿔서-손해-볼-수도-있는-이유-가까운-서버-고르기">바꿔서 손해 볼 수도 있는 이유 — 가까운 서버 고르기</h2>
+<p>큰 서비스(영상·게임 다운로드·대형 사이트)는 같은 내용을 여러 지역의
+서버에 나눠 두고, <strong>사용자에게 가까운 서버의 주소를 알려 주는 방식</strong>으로
+속도를 냅니다. 그 &quot;가까움&quot;을 판단할 때 DNS 서버의 위치나 사용자 쪽
+정보가 쓰이는데 —</p>
+<ul>
+<li>통신사 DNS는 내 회선과 같은 곳에 있어서, 이 판단이 내 위치와
+대개 잘 맞습니다</li>
+<li>공개 DNS로 바꾸면 이 판단이 어긋나 <strong>더 먼 서버로 안내받는 경우가
+있다</strong>는 보고가 있습니다 — 그러면 주소 찾기는 빨라져도 정작
+내려받기가 느려지는, 거꾸로 된 결과가 됩니다</li>
+</ul>
+<p>어느 쪽이 될지는 서비스와 DNS의 조합, 사는 곳에 따라 달라 미리
+단정할 수 없습니다. &quot;빨라질 수도, 느려질 수도 있다&quot;는 커뮤니티
+답변이 정확한 이유가 여기 있습니다.</p>
+<h2 id="바꿔-보기로-했다면-확인-순서">바꿔 보기로 했다면 — 확인 순서</h2>
+<ol>
+<li><strong>바꾸기 전에 기록부터</strong> — 속도 측정 사이트의 숫자, 그리고
+&quot;어떤 사이트에 처음 들어갈 때 얼마나 기다리는지&quot;를 적어 둡니다.
+비교할 기준이 없으면 바꾼 뒤의 느낌이 기분인지 사실인지 못 가립니다</li>
+<li><strong>어디서 바꿀지 정합니다</strong> — 이 컴퓨터만이면 윈도우의 네트워크
+어댑터 설정에서, 집 전체면 공유기 관리 화면에서 바꿉니다. 공유기에서
+바꾸면 그 공유기에 붙은 기기들에 대개 같이 적용됩니다(공유기에 따라 다릅니다)</li>
+<li><strong>IPv6도 같이 봅니다</strong> — IPv6를 쓰는 환경이라면 IPv4 칸만 바꿔서는
+여전히 통신사 DNS를 쓰는 경우가 있어, IPv6 DNS 칸도 함께 지정해야
+바뀐 것이 됩니다</li>
+<li><strong>주소는 정확히</strong> — 한 글자만 틀려도 주소 찾기 자체가 실패해서
+<strong>인터넷이 아예 안 되는 것처럼</strong> 보입니다. 바꾼 직후에 몇 개 사이트를
+열어 보세요</li>
+<li><strong>며칠 써 보고 비교합니다</strong> — 1번의 기록과 비교해 차이가 없으면,
+원래대로(자동으로 받기) 되돌려도 아무 손해가 없습니다</li>
+</ol>
+<h2 id="자주-묻는-질문">자주 묻는 질문</h2>
+<h3 id="게임-핑이-줄어드나요">게임 핑이 줄어드나요</h3>
+<p>대개 아닙니다 — 핑은 내 컴퓨터와 <strong>게임 서버 사이를 오가는 시간</strong>이고,
+DNS는 접속하는 순간 주소를 한 번 찾아 줄 뿐 게임 중에는 끼지
+않습니다. 핑이 튀는 문제는 <a href="/posts/game-ping-spike.html">핑 변동 판정</a>의
+갈래(무선·회선·서버)를 보는 편이 맞습니다.</p>
+<h3 id="어느-공개-dns가-제일-빠른가요">어느 공개 DNS가 제일 빠른가요</h3>
+<p>정답 하나가 없습니다 — <strong>내 위치와 회선에서</strong> 어느 서버가 가깝냐에
+따라 순위가 바뀌어서, 남의 측정표가 내 집의 답이 아닙니다. 위 확인
+순서의 1번과 5번처럼, 내 환경에서 재 보고 고르는 것이 유일하게 맞는
+방법입니다.</p>
+<h3 id="바꿨더니-인터넷이-아예-안-돼요">바꿨더니 인터넷이 아예 안 돼요</h3>
+<p>대개 주소를 잘못 넣은 경우입니다 — 이름을 주소로 못 바꾸니 모든
+사이트가 안 열립니다. 넣은 주소를 다시 확인하거나, 설정을 <strong>자동으로
+받기</strong>로 되돌리면 바로 돌아옵니다. 공유기에서 바꿨다면 공유기 쪽
+설정을 되돌리세요.</p>
+<h3 id="보안이나-개인정보-때문에-바꾸는-사람도-있던데요">보안이나 개인정보 때문에 바꾸는 사람도 있던데요</h3>
+<p>그런 이유로 바꾸는 경우도 있습니다 — 어느 회사의 주소록을 쓰느냐에
+따라 내가 어떤 사이트 이름을 물었는지 아는 쪽이 달라지기 때문입니다.
+다만 이건 속도와는 다른 질문이라, 이 글의 판정(속도는 그대로)과
+따로 생각하면 됩니다.</p>
+<h3 id="공유기를-재부팅하면-dns-문제도-풀리나요">공유기를 재부팅하면 DNS 문제도 풀리나요</h3>
+<p>공유기가 주소 찾기를 대신해 주는 구성이 많아서, 공유기에 쌓인 문제로
+주소 찾기가 굼뜬 경우라면 <a href="/posts/router-reboot.html">재부팅</a>이 먼저
+듣는 경우가 있습니다. DNS를 바꾸기 전에 해 볼 공짜 처방입니다.</p>
+<h2 id="정리">정리</h2>
+<ol>
+<li>DNS는 <strong>주소록</strong>입니다 — 데이터는 DNS 서버를 지나지 않습니다</li>
+<li>바꿔서 달라지는 건 <strong>처음 들어갈 때의 주소 찾기</strong>뿐입니다 — 다운로드
+속도·영상 끊김·와이파이 약함은 그대로입니다</li>
+<li>값을 하는 경우는 <strong>특정 사이트 주소를 못 찾을 때</strong>와 지금 DNS가
+느리거나 불안정할 때입니다</li>
+<li>큰 서비스가 <strong>더 먼 서버로 안내</strong>해 오히려 느려지는 경우도 있습니다 —
+미리 단정할 수 없는 이유입니다</li>
+<li>바꾼다면 <strong>전후를 재고</strong>, IPv6 칸까지 보고, 차이 없으면 되돌리세요</li>
+</ol>
+<p>인터넷 속도의 이웃 판정들 — <a href="/posts/internet-download-speed.html">다운로드 속도의 관문</a> ·
+<a href="/posts/website-not-loading.html">특정 사이트만 안 열림</a> ·
+<a href="/posts/desktop-wifi-vs-lan.html">유선 vs 와이파이</a>와 이어집니다.</p>
+<p>기준이나 동작이 실제와 다르면 <a href="/contact.html">알려주세요</a>. 확인 후 갱신합니다.</p>
+  </div>
+
+  
+
+  <p class="tags"><span class="tag">DNS</span> <span class="tag">공개DNS</span> <span class="tag">인터넷속도</span> <span class="tag">공유기설정</span> <span class="tag">DNS변경</span></p>
+</article>
+
+<section class="related" aria-labelledby="related-h">
+  <h2 id="related-h">같이 보면 좋은 글</h2>
+  <ul class="card-list">
+    <li class="card">
+      <a href="/posts/game-ping-spike.html">
+        <span class="card-cat">네트워크</span>
+        <span class="card-title">인터넷은 멀쩡한데 게임 핑만 튈 때 — 속도가 아니라 변동의 문제입니다</span>
+        <span class="card-desc">속도 측정은 잘 나오고 핑 테스트도 낮은데 게임에서만 순간순간 핑이 튀는 증상은 축을 잘못 재고 있는 경우입니다. 반응 시간은 평균이 아니라 변동이 문제라서 — 튀는 정황(어느 게임·어느 시간·유선 여부)으로 컴퓨터 안, 집 안, 집 밖을 가르는 판정 순서를 정리했습니다.</span>
+      </a>
+    </li>
+    <li class="card">
+      <a href="/posts/internet-random-disconnect.html">
+        <span class="card-cat">네트워크</span>
+        <span class="card-title">인터넷이 툭 끊겼다 돌아올 때 — 범위와 층, 두 번만 자르면 됩니다</span>
+        <span class="card-desc">잘 되던 인터넷이 하루 몇 번씩 몇 초에서 몇 분간 끊겼다 저절로 돌아오는 순단은 원인 후보가 많아 미궁이 되기 쉽습니다. 끊기는 범위(내 기기만인가 온 집인가)와 끊긴 층(공유기 앞인가 뒤인가), 두 번의 가르기로 용의자를 좁히는 격리 순서를 정리했습니다.</span>
+      </a>
+    </li>
+    <li class="card">
+      <a href="/posts/modem-direct-connection.html">
+        <span class="card-cat">네트워크</span>
+        <span class="card-title">공유기 없이 모뎀에 컴퓨터 직결 — 됩니다, 공유기가 해주던 세 가지 일만 알면요</span>
+        <span class="card-desc">컴퓨터 한 대뿐인데 공유기가 꼭 필요한지, 모뎀에 직결하면 더 빠른지 궁금해하는 질문이 꾸준합니다. 직결은 표준 구성이라 됩니다 — 다만 공유기가 조용히 해주던 나눠 쓰기·문지기·내부망 세 가지 일이 사라진다는 것만 알면, 판정은 간단합니다.</span>
+      </a>
+    </li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-links">
+      <a href="/about.html">소개</a>
+      <a href="/contact.html">문의</a>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/terms.html">이용약관</a>
+      <a href="/disclosure.html">제휴 고지</a>
+    </p>
+    <p class="footer-note">
+      직접 사용해 본 제품이 아니라, 공개된 스펙과 벤치마크를 기준으로 선별했습니다.
+    </p>
+    <p class="footer-copy">© 2026 스펙핏</p>
+  </div>
+</footer>
+
+<script>
+document.querySelector('[data-theme-toggle]').addEventListener('click',function(){
+  var el=document.documentElement;
+  var cur=el.getAttribute('data-theme');
+  if(!cur){cur=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+  var next=cur==='dark'?'light':'dark';
+  el.setAttribute('data-theme',next);
+  try{localStorage.setItem('theme',next)}catch(e){}
+});
+</script>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target&&e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;
+  if(!a||typeof gtag!=='function')return;
+  gtag('event','affiliate_click',{
+    link_url:a.href,
+    link_text:(a.textContent||'').trim().slice(0,80),
+    page_path:location.pathname
+  });
+},true);
+</script>
+
+</body>
+</html>

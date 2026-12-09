@@ -1083,6 +1083,7 @@ export const figures = {
   'wheel-autoscroll-split': wheelAutoscrollSplit,
   'taskbar-stuck-triage': taskbarStuckTriage,
   'lang-drift-three': langDriftThree,
+  'dns-lookup-vs-transfer': dnsLookupVsTransfer,
 };
 
 /**
@@ -8629,5 +8630,36 @@ function gameLoadTimeline() {
     '게임 설치 위치와 로딩',
     W, 212, b,
     '게임을 SSD에 설치하면 실행과 맵 로딩처럼 기다리는 구간이 짧아지지만, 플레이 중의 프레임은 그래픽카드와 CPU가 정하므로 HDD와 같습니다. 다만 플레이 중에도 계속 데이터를 읽는 일부 오픈월드 게임은 HDD에서 끊김이나 늦게 뜨는 풍경이 생길 수 있어, 이런 게임은 SSD에 두는 편이 낫습니다.'
+  );
+}
+
+/**
+ * DNS 를 바꿔도 달라지는 건 주소 찾기 칸뿐 — 내려받기 칸은 회선·서버 몫.
+ * dns-change-speed 고정. 칸 길이는 개념(수치 아님).
+ */
+function dnsLookupVsTransfer() {
+  const W = 640;
+  let b = '';
+  b += t(24, 24, '접속 한 번의 시간 — DNS가 쥔 건 맨 앞의 짧은 칸뿐입니다', { weight: 600, size: 12.5 });
+  const x0 = 110;
+  const row = (y, label, look) => {
+    let o = t(x0 - 10, y + 15, label, { size: 9, weight: 700, fill: COLOR.text, anchor: 'end' });
+    o += rect(x0, y + 2, look, 20, COLOR.accent, { r: 3 });
+    o += t(x0 + look + 6, y - 4, '주소 찾기', { size: 7.6, fill: COLOR.accent });
+    const x = x0 + look + 4;
+    o += rect(x, y + 2, 616 - x, 20, COLOR.soft, { r: 3, stroke: COLOR.line });
+    o += t(x + (616 - x) / 2, y + 16, '내려받기 — 회선 · 공유기 · 상대 서버가 정하는 칸', { size: 8.4, fill: COLOR.text, anchor: 'middle' });
+    return o;
+  };
+  b += row(52, '통신사 DNS', 26);
+  b += row(96, '공개 DNS', 18);
+  b += t(x0, 138, '바꿔서 달라지는 건 앞 칸의 길이뿐 — 뒤 칸은 그대로입니다', { size: 8.4, fill: COLOR.mute });
+  b += rect(24, 152, 592, 52, COLOR.soft, { r: 6, stroke: COLOR.line });
+  b += t(36, 170, '자주 가는 사이트는 앞 칸조차 없음 — 한 번 찾은 주소를 컴퓨터·브라우저가 기억(캐시)', { size: 8.4, weight: 700, fill: COLOR.fit });
+  b += t(36, 190, '반대로 큰 서비스가 더 먼 서버로 안내하면 뒤 칸이 길어질 수도 있음(경우가 있다는 보고)', { size: 8.4, fill: COLOR.over });
+  return figure(
+    'DNS 변경과 접속 시간',
+    W, 218, b,
+    '사이트에 접속할 때 DNS는 맨 앞에서 이름을 주소로 바꿔 주는 짧은 구간만 맡고, 실제 데이터를 내려받는 긴 구간은 회선과 공유기, 상대 서버가 정합니다. DNS를 바꾸면 앞 구간의 길이만 달라지고, 자주 가는 사이트는 주소를 기억해 두므로 앞 구간 자체가 없는 경우가 많습니다. 칸 길이는 개념을 보여 주기 위한 것이며 측정값이 아닙니다.'
   );
 }
