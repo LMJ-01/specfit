@@ -127,7 +127,7 @@ ${body}
       <a href="/disclosure.html">제휴 고지</a>
     </p>
     <p class="footer-note">
-      ${escapeHtml(config.methodNotice)}
+      ${escapeHtml(config.footerNote)}
     </p>
     <p class="footer-copy">© ${new Date().getFullYear()} ${escapeHtml(config.siteName)}</p>
   </div>
