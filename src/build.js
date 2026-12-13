@@ -781,6 +781,40 @@ ${urls
     )
   );
 
+  // ---- 합친 글의 옛 주소 ----
+  // config.redirects 의 옛 slug 마다 새 글로 곧장 넘기는 작은 페이지를 만듭니다.
+  for (const [from, to] of Object.entries(config.redirects || {})) {
+    const target = posts.find((p) => p.slug === to);
+    if (!target) {
+      warnings.push(`redirects: '${from}' → '${to}' 대상 글이 없습니다`);
+      continue;
+    }
+    if (posts.some((p) => p.slug === from)) {
+      warnings.push(`redirects: '${from}' 글이 아직 있습니다 — 옛 글 파일을 지우거나 줄을 빼세요`);
+      continue;
+    }
+    const abs = `${config.siteUrl.replace(/\/$/, '')}${target.url}`;
+    written.push(
+      await write(
+        `posts/${from}.html`,
+        `<!doctype html>
+<html lang="${config.lang}">
+<head>
+<meta charset="utf-8">
+<title>${target.title.replace(/[<>&"]/g, '')}</title>
+<link rel="canonical" href="${abs}">
+<meta http-equiv="refresh" content="0; url=${target.url}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<p>이 글은 <a href="${target.url}">${target.title.replace(/[<>&"]/g, '')}</a>로 합쳐졌습니다.</p>
+</body>
+</html>
+`
+      )
+    );
+  }
+
   // ---- 404 ----
   // GitHub Pages 는 루트의 404.html 을 없는 주소에 자동으로 내보냅니다.
   // sitemap 에는 넣지 않습니다 — 404 상태로 응답되므로 색인 대상이 아닙니다.
