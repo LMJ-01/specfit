@@ -25,7 +25,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"인터넷은 멀쩡한데 게임 핑만 튈 때 — 속도가 아니라 변동의 문제입니다","description":"속도 측정은 잘 나오고 핑 테스트도 낮은데 게임에서만 순간순간 핑이 튀는 증상은 축을 잘못 재고 있는 경우입니다. 반응 시간은 평균이 아니라 변동이 문제라서 — 튀는 정황(어느 게임·어느 시간·유선 여부)으로 컴퓨터 안, 집 안, 집 밖을 가르는 판정 순서를 정리했습니다.","datePublished":"2026-09-27","dateModified":"2026-09-27","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/game-ping-spike.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"인터넷은 멀쩡한데 게임 핑만 튈 때 — 속도가 아니라 변동의 문제입니다","description":"속도 측정은 잘 나오고 핑 테스트도 낮은데 게임에서만 순간순간 핑이 튀는 증상은 축을 잘못 재고 있는 경우입니다. 반응 시간은 평균이 아니라 변동이 문제라서 — 튀는 정황(어느 게임·어느 시간·유선 여부)으로 컴퓨터 안, 집 안, 집 밖을 가르는 판정 순서를 정리했습니다.","datePublished":"2026-09-27","dateModified":"2026-12-17","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/game-ping-spike.html","image":"https://specfit.kr/assets/og-default.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"네트워크","item":"https://specfit.kr/network.html"},{"@type":"ListItem","position":3,"name":"인터넷은 멀쩡한데 게임 핑만 튈 때 — 속도가 아니라 변동의 문제입니다","item":"https://specfit.kr/posts/game-ping-spike.html"}]}</script>
 </head>
 <body class="is-post">
@@ -69,7 +69,7 @@
     <h1>인터넷은 멀쩡한데 게임 핑만 튈 때 — 속도가 아니라 변동의 문제입니다</h1>
     <p class="post-meta">
       <time datetime="2026-09-27">2026년 9월 27일</time>
-      
+      <span class="updated">· 2026년 12월 17일 갱신</span>
     </p>
   </header>
 
@@ -131,6 +131,16 @@
 핑 그래프와 대조하세요. <strong>게임이 튀는 순간 외부 핑도 같이
 튀면</strong> 회선·경로 쪽 정황이고, <strong>외부 핑은 평온한데 게임만
 튀면</strong> 그 게임의 서버·경로 갈래입니다.</p>
+<p>연속 핑을 처음 띄워 본다면 이 순서면 됩니다.</p>
+<ol>
+<li><strong>Win + R</strong>을 누르고 <code>cmd</code>를 입력해 Enter — 검은 창(명령 프롬프트)이 열립니다</li>
+<li><code>ipconfig</code>를 입력하면 나오는 <strong>기본 게이트웨이</strong> 줄의 숫자(<code>192.168.0.1</code> 같은 모양)가 공유기 주소입니다</li>
+<li><code>ping -t 공유기주소</code>를 입력해 띄워 두고, 창을 하나 더 열어 <code>ping -t</code> 뒤에 자주 가는 큰 사이트
+주소를 넣어 하나 더 띄웁니다(핑에 답하지 않는 사이트도 있어서, 답이 안 오면 다른 사이트로 바꿉니다)</li>
+<li>줄마다 나오는 <strong>시간=○○ms</strong>가 핑입니다. 튀는 순간 이 숫자가 크게 뛰거나 &quot;요청 시간이
+만료되었습니다&quot;가 섞여 나옵니다</li>
+<li>멈출 때는 <strong>Ctrl + C</strong></li>
+</ol>
 <p>마무리로 정황 둘 — <strong>특정 게임만 튄다면</strong> 회선이 아니라 그
 게임과 나 사이의 경로·서버 문제 쪽이라, 게임사의 서버 상태
 공지와 커뮤니티의 동시간 하소연이 판정 근거입니다. 다 같이
@@ -143,7 +153,6 @@
 쪽이고, 온라인 게임인데 핑은 평온하고 <strong>화면만 뚝뚝 끊긴다</strong>면
 <a href="/posts/game-stutter-fps.html">프레임 간격의 문제</a>입니다. 축만
 제대로 잡아도 검색의 절반은 걸러집니다.</p>
-<p>기준이나 동작이 실제와 다르면 <a href="/contact.html">알려주세요</a>. 확인 후 갱신합니다.</p>
   </div>
 
   
