@@ -25,7 +25,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"녹화만 켜면 게임이 버벅일 때 — 압축을 누가 하느냐의 문제입니다","description":"게임은 잘 돌아가는데 녹화나 방송을 켜는 순간 프레임이 뚝 떨어지는 증상은 게시판 단골입니다. 녹화는 받아서·압축해서·저장하는 세 단계이고, 프레임을 깎는 주범은 대개 압축 단계의 담당자 선택입니다 — 판정과 처방 순서를 정리했습니다.","datePublished":"2026-09-24","dateModified":"2026-10-23","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/game-recording-fps-drop.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"녹화만 켜면 게임이 버벅일 때 — 압축을 누가 하느냐의 문제입니다","description":"게임은 잘 돌아가는데 녹화나 방송을 켜는 순간 프레임이 뚝 떨어지는 증상은 게시판 단골입니다. 녹화는 받아서·압축해서·저장하는 세 단계이고, 프레임을 깎는 주범은 대개 압축 단계의 담당자 선택입니다 — 판정과 처방 순서를 정리했습니다.","datePublished":"2026-09-24","dateModified":"2026-12-19","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/game-recording-fps-drop.html","image":"https://specfit.kr/assets/og-default.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"GPU","item":"https://specfit.kr/gpu.html"},{"@type":"ListItem","position":3,"name":"녹화만 켜면 게임이 버벅일 때 — 압축을 누가 하느냐의 문제입니다","item":"https://specfit.kr/posts/game-recording-fps-drop.html"}]}</script>
 </head>
 <body class="is-post">
@@ -69,7 +69,7 @@
     <h1>녹화만 켜면 게임이 버벅일 때 — 압축을 누가 하느냐의 문제입니다</h1>
     <p class="post-meta">
       <time datetime="2026-09-24">2026년 9월 24일</time>
-      <span class="updated">· 2026년 10월 23일 갱신</span>
+      <span class="updated">· 2026년 12월 19일 갱신</span>
     </p>
   </header>
 
@@ -111,10 +111,15 @@ CPU가 치솟으며 프레임이 빠진다면 소프트웨어 인코딩 정황�
 <p><strong>첫째, 녹화 도구의 인코더 설정을 하드웨어 인코더로.</strong> 녹화·방송
 도구의 출력/인코더 설정에 CPU 방식(x264류)과 그래픽카드
 방식(제조사 인코더)이 나란히 있는 경우가 대부분입니다 — 이 전환
-하나가 이 증상의 가장 큰 손잡이입니다. 품질 차이를 걱정하는
+하나가 이 증상의 가장 큰 손잡이입니다. 흔히 <strong>설정 → 출력(Output) → 인코더</strong> 같은
+자리에 있고, 이름에 NVENC·AMF·QSV처럼 그래픽 제조사 표시가 붙은 쪽이 하드웨어 인코더입니다. 품질 차이를 걱정하는
 이야기도 있지만, 게임이 버벅여서 판정 자체가 흔들리는 것보다는
 한참 나은 거래고, 요즘 하드웨어 인코더 품질은 시청용으로
 충분하다는 평이 일반적입니다.</p>
+<p>녹화 프로그램을 따로 깔지 않았다면 윈도우에 들어 있는 <strong>게임 바</strong>(<strong>Win + G</strong>로 열고, 녹화 시작·중지는
+<strong>Win + Alt + R</strong>)나 그래픽카드 제조사 앱의 녹화 기능으로 같은 장면을 한 번 비교해 보세요. 이쪽은
+그래픽카드 쪽 압축을 쓰는 경우가 많아, 지금 쓰는 도구에서만 버벅인다면 그 도구의 인코더 설정이 범인일
+가능성이 커집니다.</p>
 <p><strong>둘째, 저장 위치를 봅니다.</strong> 압축을 넘겨도 끊긴다면 저장 단계
 차례입니다 — 높은 비트레이트 녹화가 <strong>하드디스크나
 <a href="/posts/ssd-full-slowdown.html">거의 꽉 찬 SSD</a></strong>로 가고 있다면
@@ -144,7 +149,6 @@ CPU가 치솟으며 프레임이 빠진다면 소프트웨어 인코딩 정황�
 까맣고 녹화 파일은 멀쩡한 경우도 있으니 파일부터 열어 보세요. 노트북의 어느
 단자·화면이 어느 그래픽에 물려 있는지는 <a href="/posts/laptop-dual-monitor-output.html">노트북 외부 모니터 글</a>의
 포트 경로 이야기와 같은 구조입니다.</p>
-<p>기준이나 동작이 실제와 다르면 <a href="/contact.html">알려주세요</a>. 확인 후 갱신합니다.</p>
   </div>
 
   
