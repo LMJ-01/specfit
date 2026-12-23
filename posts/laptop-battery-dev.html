@@ -25,7 +25,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"개발용 노트북 배터리 — 표기 시간이 안 맞는 이유","description":"제조사 표기는 영상 재생 기준입니다. 개발은 부하가 달라 계산이 다릅니다. Wh와 소비 전력으로 실제 시간을 뽑는 법과 확인 명령을 정리했습니다.","datePublished":"2026-08-17","dateModified":"2026-11-07","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/laptop-battery-dev.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"개발용 노트북 배터리 — 표기 시간이 안 맞는 이유","description":"제조사 표기는 영상 재생 기준입니다. 개발은 부하가 달라 계산이 다릅니다. Wh와 소비 전력으로 실제 시간을 뽑는 법과 확인 명령을 정리했습니다.","datePublished":"2026-08-17","dateModified":"2026-12-24","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/laptop-battery-dev.html","image":"https://specfit.kr/assets/og-default.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"노트북","item":"https://specfit.kr/laptop.html"},{"@type":"ListItem","position":3,"name":"개발용 노트북 배터리 — 표기 시간이 안 맞는 이유","item":"https://specfit.kr/posts/laptop-battery-dev.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"배터리는 나중에 교체할 수 있나요","acceptedAnswer":{"@type":"Answer","text":"제조사 서비스로는 대개 가능합니다. 다만 최근 얇은 모델은 접착식이 많아 사용자가 직접 하기는 어렵습니다. SSD처럼 쉽게 바꾸는 부품이 아닙니다."}},{"@type":"Question","name":"항상 꽂아두면 배터리가 상하나요","acceptedAnswer":{"@type":"Answer","text":"완충 상태로 오래 두는 것이 좋지는 않습니다. 그래서 요즘 노트북에는 충전을 80% 선에서 멈추는 기능이 들어 있는 경우가 많습니다. 주로 책상에서 쓰신다면 켜두시는 편이 낫습니다. 오래 꽂아 둔 노트북의 바닥이 들뜨거나 터치패드가 솟아올랐다면 상한 정도가 아니라 배터리가 부푼 신호일 수 있으니 바로 사용을 멈추세요."}},{"@type":"Question","name":"\"전원 연결됨, 충전하고 있지 않음\"이 뜹니다","acceptedAnswer":{"@type":"Answer","text":"대개 위의 충전 상한 기능이 일하는 중입니다. 80% 근처에서 멈춰 있다면 이쪽이고, 제조사 앱이나 바이오스에서 기본으로 켜 둔 제품도 있습니다. 상한과 상관없는 숫자에서 멈춘다면 두 갈래를 봅니다. 본체가 뜨거우면 온도 보호로 충전을 잠시 쉬는 경우가 있고, 이불 위처럼 바닥이 막힌 자리가 단골입니다. 어댑터 와트가 모자라면 전원은 들어와도 충전까지 못 갑니다. 충전기 와트 판정이 그 확인입니다."}},{"@type":"Question","name":"배터리가 몇 % 남았는지가 실제와 다릅니다","acceptedAnswer":{"@type":"Answer","text":"배터리가 닳으면 실제 용량과 표시가 어긋납니다. powercfg /batteryreport 로 설계 용량과 현재 용량을 비교해 보세요. 차이가 크면 노후입니다."}},{"@type":"Question","name":"화면 밝기가 그렇게 영향이 큰가요","acceptedAnswer":{"@type":"Answer","text":"큽니다. 화면은 상시 켜져 있는 부품이라 누적이 큽니다. 밝기 단축키(Fn 조합)를 눌러도 그대로라면 대개 키 쪽이 아니라 그래픽 드라이버나 제조사 단축키 프로그램이 빠진 경우입니다 — 윈도우 재설치·초기화 뒤에 흔하고, 제조사 지원 페이지의 드라이버를 다시 깔면 돌아옵니다. 그 전에 설정의 밝기 슬라이더가 움직이는지부터 보세요. 밝기를 낮추는 것이 가장 손쉬운 절약입니다."}},{"@type":"Question","name":"맥북이 배터리가 더 오래 가나요","acceptedAnswer":{"@type":"Answer","text":"일반적으로 유리한 편입니다. 다만 로컬 LLM처럼 오래 부하가 걸리는 작업에서는 맥도 빨리 닳습니다. 칩별 차이는 맥북 에어 vs 프로에 있습니다."}},{"@type":"Question","name":"로컬 LLM을 배터리로 돌려도 되나요","acceptedAnswer":{"@type":"Answer","text":"동작은 합니다. 다만 소비 전력이 커서 시간이 매우 짧고, 배터리 모드에서 성능도 제한됩니다. 전원을 꽂고 쓰는 작업이라고 보시는 편이 맞습니다. 사양 기준은 Ollama 최소 사양에 있습니다."}}]}</script>
 </head>
@@ -70,7 +70,7 @@
     <h1>개발용 노트북 배터리 — 표기 시간이 안 맞는 이유</h1>
     <p class="post-meta">
       <time datetime="2026-08-17">2026년 8월 17일</time>
-      <span class="updated">· 2026년 11월 7일 갱신</span>
+      <span class="updated">· 2026년 12월 24일 갱신</span>
     </p>
   </header>
 
@@ -234,19 +234,13 @@
 <p>동작은 합니다. 다만 소비 전력이 커서 시간이 매우 짧고, 배터리 모드에서 성능도 제한됩니다.
 <strong>전원을 꽂고 쓰는 작업</strong>이라고 보시는 편이 맞습니다.
 사양 기준은 <a href="/posts/ollama-minimum-spec.html">Ollama 최소 사양</a>에 있습니다.</p>
-<h2 id="정리">정리</h2>
-<ol>
-<li><strong>mAh 가 아니라 Wh</strong> 를 보세요. 전압이 다르면 비교가 안 됩니다</li>
-<li><strong>대부분 100Wh 아래</strong>입니다. 항공 규정 때문이고, 여지는 최대 두 배 정도입니다</li>
-<li>실제 시간은 <strong>Wh ÷ 소비 W</strong> 입니다. 나눗셈 하나면 나옵니다</li>
-<li>표기 시간은 영상 재생 기준입니다. <strong>절반 이하로 잡으세요</strong></li>
-<li><strong>배터리로 돌리면 성능이 제한됩니다.</strong> 시간보다 이쪽이 성가십니다 —
-<a href="/posts/laptop-slow-on-battery.html">왜 그런지와 조절 손잡이</a>는 따로 정리했습니다</li>
-<li><code>powercfg /batteryreport</code> 로 <strong>본인 기기에서 직접 재세요</strong></li>
-</ol>
+<h2 id="살-때와-쓸-때-볼-것이-다릅니다">살 때와 쓸 때, 볼 것이 다릅니다</h2>
+<p><strong>살 때</strong>는 사양표의 Wh를 내가 하는 일의 소비 전력으로 나눠 보세요. 제조사가 적은 시간은
+절반 이하로 잡는 편이 안전합니다. <strong>이미 쓰는 노트북</strong>이라면 계산보다 <code>powercfg /batteryreport</code>로
+직접 재는 쪽이 정확합니다. 시간은 괜찮은데 전원만 뽑으면 느려진다면 배터리 용량 문제가
+아닙니다 — <a href="/posts/laptop-slow-on-battery.html">왜 그런지와 조절하는 법</a>을 따로 정리했습니다.</p>
 <p>(가방에서 꺼낼 때마다 <strong>뜨겁고 배터리가 줄어 있다</strong>면 — 배터리
 탓이 아니라 <a href="/posts/laptop-hot-in-bag.html">절전이 깨어난 문제</a>입니다.)</p>
-<p>수치가 실제와 다르면 <a href="/contact.html">알려주세요</a>. 확인 후 갱신합니다.</p>
   </div>
 
   
