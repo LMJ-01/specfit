@@ -25,7 +25,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"램이 절반만 인식될 때 — 어느 숫자가 모자란지부터 봅니다","description":"램을 추가했는데 용량이 그대로거나, 32GB를 꽂았는데 16GB만 잡히는 증상은 커뮤니티 질문 게시판의 단골입니다. 그런데 \"설치된 RAM\"이 모자란 것과 \"사용 가능\"만 적은 것은 완전히 다른 문제라 — 숫자 두 개를 가르는 것부터가 판정의 시작입니다. 층별 격리 순서를 정리했습니다.","datePublished":"2026-09-28","dateModified":"2026-12-02","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/ram-not-detected.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"램이 절반만 인식될 때 — 어느 숫자가 모자란지부터 봅니다","description":"램을 추가했는데 용량이 그대로거나, 32GB를 꽂았는데 16GB만 잡히는 증상은 커뮤니티 질문 게시판의 단골입니다. 그런데 \"설치된 RAM\"이 모자란 것과 \"사용 가능\"만 적은 것은 완전히 다른 문제라 — 숫자 두 개를 가르는 것부터가 판정의 시작입니다. 층별 격리 순서를 정리했습니다.","datePublished":"2026-09-28","dateModified":"2026-12-25","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/ram-not-detected.html","image":"https://specfit.kr/assets/og-default.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"메모리·스토리지","item":"https://specfit.kr/memory.html"},{"@type":"ListItem","position":3,"name":"램이 절반만 인식될 때 — 어느 숫자가 모자란지부터 봅니다","item":"https://specfit.kr/posts/ram-not-detected.html"}]}</script>
 </head>
 <body class="is-post">
@@ -69,7 +69,7 @@
     <h1>램이 절반만 인식될 때 — 어느 숫자가 모자란지부터 봅니다</h1>
     <p class="post-meta">
       <time datetime="2026-09-28">2026년 9월 28일</time>
-      <span class="updated">· 2026년 12월 2일 갱신</span>
+      <span class="updated">· 2026년 12월 25일 갱신</span>
     </p>
   </header>
 
@@ -93,13 +93,23 @@
 </svg>
 <figcaption>설치된 RAM 자체가 모자라면 하드웨어 층(슬롯·접촉·모듈), 설치는 다 잡히는데 사용 가능만 적으면 예약 층입니다.</figcaption>
 </figure>
+<h2 id="숫자는-여기서-봅니다">숫자는 여기서 봅니다</h2>
+<ul>
+<li><strong>설정 → 시스템 → 정보</strong> — &quot;설치된 RAM&quot; 옆에 <code>16.0GB(15.8GB 사용 가능)</code>처럼 두 숫자가 나란히
+나옵니다. 괄호 앞이 꽂혀 있다고 잡힌 양, 괄호 안이 윈도우가 쓸 수 있는 양입니다</li>
+<li><strong>작업 관리자</strong> — <code>Ctrl+Shift+Esc</code>를 누르고 <strong>성능 → 메모리</strong>로 갑니다. 아래쪽 <strong>사용된 슬롯</strong>에서
+램이 몇 장 잡혔는지 봅니다. 두 장을 꽂았는데 <code>1/2</code>이나 <code>1/4</code>이라면 한 장을 못 보고 있는 것입니다</li>
+</ul>
+<p>장수는 맞는데 용량이 모자라다면 고장을 의심하기 전에 <strong>컴퓨터가 받을 수 있는 한계</strong>부터 확인하세요.
+메인보드나 노트북마다 꽂을 수 있는 최대 용량이 정해져 있고, 제조사 홈페이지의 제품 사양에서
+모델명으로 찾을 수 있습니다. 중고로 산 램이라면 스티커에 적힌 용량이 산 용량과 같은지도 봅니다.</p>
 <h2 id="설치된-ram부터-모자라다-하드웨어-층">설치된 RAM부터 모자라다 — 하드웨어 층</h2>
 <p>하드웨어가 램의 존재 자체를 못 보는 상태라, 용의자는 <strong>모듈·
 슬롯·접촉</strong> 셋입니다. 공짜 격리 실험으로 갈립니다.</p>
 <ul>
 <li><strong>재장착부터</strong> — 끄고 <strong>전원 케이블까지 뽑은 뒤</strong> 케이스 금속을 짚어
 <a href="/posts/pc-static-shock.html">몸의 정전기를 비우고</a> 시작하세요. 딸깍 소리가 나게 끝까지 다시 꽂는 것만으로
-돌아오는 경우가 실제로 많습니다(꽂다가 방향을 거꾸로 밀어 넣었던
+돌아오는 경우가 있습니다(꽂다가 방향을 거꾸로 밀어 넣었던
 기억이 있다면 <a href="/posts/ram-inserted-backwards.html">거꾸로 꽂았을 때 살펴볼 곳</a>부터).
 접촉 불량은 이 증상의 단골
 이고, 청소·이사 뒤라면 더욱요 — 쿨러를 방금 달았거나 나사를
@@ -120,13 +130,17 @@
 오래 걸리는 건 <a href="/posts/pc-turns-off-then-on.html">메모리 점호</a>
 라는 정상 동작입니다</li>
 </ul>
+<p><strong>노트북이라면</strong> 순서가 조금 다릅니다. 충전기를 뽑아도 안에 배터리가 있어 전기가 끊기지 않고,
+뒷판을 여는 것이 보증에 영향을 주는 제품도 있습니다. 직접 다시 꽂기보다 제조사 서비스나 램을 달아 준
+곳에 먼저 물어보세요. 램 한 장이 처음부터 붙어 있어 뺄 수 없는 노트북도 있습니다 —
+<a href="/posts/laptop-ram-onboard-lpcamm2.html">붙어 있는 램인지 확인하는 법</a>.</p>
 <p>꽂은 직후 <strong>아예 화면조차 안 나온다</strong>면 이 글이 아니라
 <a href="/posts/pc-boot-no-display.html">부팅 무화면 판정</a>의 영역이고 —
 램 경고등·비프음이 그 글의 단서입니다.</p>
 <h2 id="설치는-다-잡히는데-사용-가능만-적다-예약-층">설치는 다 잡히는데 사용 가능만 적다 — 예약 층</h2>
 <p>하드웨어는 결백합니다. 윈도우 화면에서 &quot;16.0GB(12.9GB 사용
 가능)&quot;처럼 보이는 차이는 <strong>누군가 합법적으로 잡아둔 몫</strong>인
-경우가 대부분입니다.</p>
+경우가 많습니다.</p>
 <ul>
 <li><strong>하드웨어 예약</strong> — 시스템 정보나 작업 관리자에 &quot;하드웨어
 예약&quot; 항목으로 표시됩니다. 내장그래픽이 화면용으로 메모리
@@ -138,8 +152,13 @@
 <li><strong>msconfig의 함정</strong> — 부팅 문제를 검색하다 시스템 구성
 (msconfig)의 부팅 옵션에서 <strong>&quot;최대 메모리&quot;에 체크</strong>해 둔
 경우 — 이 값이 낮게 박혀 있으면 멀쩡한 램을 윈도우가 스스로
-안 쓰는 상태가 됩니다. 체크를 해제하고 재부팅하는 것이 이
-갈래의 유명한 처방입니다</li>
+안 쓰는 상태가 됩니다. <strong>Win + R</strong> → <code>msconfig</code> 입력 → <strong>부팅</strong> 탭 →
+<strong>고급 옵션</strong>에서 볼 수 있습니다. 체크돼 있다면 해제하고 재부팅합니다.
+체크가 원래 없었다면 원인이 아니니 건드리지 않고 넘어갑니다</li>
+<li><strong>32비트 윈도우</strong> — 오래된 컴퓨터에서 램을 늘려도 4GB 근처에서
+멈춰 있다면 이쪽입니다. 32비트 윈도우는 4GB까지만 쓸 수 있습니다.
+설정 → 시스템 → 정보의 <strong>시스템 종류</strong>에 &quot;32비트 운영 체제&quot;라고
+적혀 있는지 보세요. 64비트로 바꾸려면 윈도우를 새로 설치해야 합니다</li>
 <li><strong>예약이 절반 가까이 뭉텅</strong>이라면 — 설계 몫을 넘어선 정황이라
 바이오스의 메모리 관련 설정(내장그래픽 할당 등)과 위 msconfig
 를 차례로 확인할 자리입니다</li>
