@@ -25,7 +25,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"맥으로 로컬 LLM — 통합메모리 몇 GB를 사야 하나","description":"맥은 램이 VRAM 역할까지 합니다. 그런데 전체를 다 쓰지는 못하고, 속도는 용량이 아니라 칩이 정합니다. 살 때 정해지고 나중에 못 바꿉니다.","datePublished":"2026-08-15","dateModified":"2026-11-15","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/mac-unified-memory-local-llm.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"맥으로 로컬 LLM — 통합메모리 몇 GB를 사야 하나","description":"맥은 램이 VRAM 역할까지 합니다. 그런데 전체를 다 쓰지는 못하고, 속도는 용량이 아니라 칩이 정합니다. 살 때 정해지고 나중에 못 바꿉니다.","datePublished":"2026-08-15","dateModified":"2026-12-26","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/mac-unified-memory-local-llm.html","image":"https://specfit.kr/assets/og-default.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"노트북","item":"https://specfit.kr/laptop.html"},{"@type":"ListItem","position":3,"name":"맥으로 로컬 LLM — 통합메모리 몇 GB를 사야 하나","item":"https://specfit.kr/posts/mac-unified-memory-local-llm.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"맥북에어로도 로컬 LLM이 되나요","acceptedAnswer":{"@type":"Answer","text":"됩니다. 다만 에어는 M5 기본 칩이라 대역폭 153 GB/s이고 팬이 없습니다. 7~8B 모델은 무리 없지만, 길게 돌리면 발열로 속도가 떨어질 수 있습니다. 14B 이상을 상시로 쓸 계획이면 프로 쪽이 맞습니다."}},{"@type":"Question","name":"나중에 메모리를 늘릴 수 있나요","acceptedAnswer":{"@type":"Answer","text":"없습니다. 애플 실리콘은 메모리가 칩 패키지에 붙어 있어 교체가 불가능합니다. 살 때 정해야 하고, 부족하면 기기를 바꾸는 수밖에 없습니다. 이것 때문에 한 단계 위를 고르는 편이 안전합니다."}},{"@type":"Question","name":"같은 64GB면 M5 Pro와 M5 Max가 같나요","acceptedAnswer":{"@type":"Answer","text":"올라가는 모델 크기는 같고, 속도가 다릅니다. 쓸 수 있는 몫은 둘 다 약 46GB지만 대역폭이 307 vs 614 GB/s입니다 (64GB를 고를 수 있는 M5 Max는 GPU 40코어 구성입니다). 같은 모델이 Max에서 더 빠릅니다."}},{"@type":"Question","name":"맥 vs 그래픽카드, 로컬 LLM에는 뭐가 낫나요","acceptedAnswer":{"@type":"Answer","text":"32B 이하만 쓸 거면 그래픽카드가 낫습니다. 같은 값에 더 빠릅니다. 70B를 쓰고 싶으면 맥 말고는 현실적인 선택지가 없습니다. 그래픽카드로는 32GB(RTX 5090)가 개인용 상한입니다."}},{"@type":"Question","name":"인텔 맥은 어떤가요","acceptedAnswer":{"@type":"Answer","text":"통합 메모리 구조가 아니라서 이 글의 내용이 적용되지 않습니다. 전용 GPU가 없는 모델이라면 CPU로만 돌아가 매우 느립니다."}}]}</script>
 </head>
@@ -70,7 +70,7 @@
     <h1>맥으로 로컬 LLM — 통합메모리 몇 GB를 사야 하나</h1>
     <p class="post-meta">
       <time datetime="2026-08-15">2026년 8월 15일</time>
-      <span class="updated">· 2026년 11월 15일 갱신</span>
+      <span class="updated">· 2026년 12월 26일 갱신</span>
     </p>
   </header>
 
@@ -195,7 +195,7 @@
 <p>그리고 <strong>속도는 이 표와 별개로 칩이 정합니다.</strong> 아래에서 설명합니다.</p>
 <h2 id="맥에서-헷갈리는-것-두-가지">맥에서 헷갈리는 것 두 가지</h2>
 <h3 id="1-전체-메모리를-다-쓰지는-못합니다">1. 전체 메모리를 다 쓰지는 못합니다</h3>
-<p>이게 가장 많이 어긋나는 부분입니다.</p>
+<p>여기서 계산이 자주 어긋납니다.</p>
 <p>macOS는 통합 메모리 <strong>전부를 모델에 내주지 않습니다.</strong>
 GPU 작업에 쓸 수 있는 몫에 상한이 있고, 대략 <strong>전체의 3분의 2에서 4분의 3 선</strong>입니다
 (메모리가 작은 구성일수록 비율이 낮습니다). 나머지는 운영체제와 다른 프로그램 몫입니다.</p>
@@ -270,7 +270,7 @@ M5 Pro · 24GB    16GB 까지 올라감,  307 GB/s   ← 더 작은데 훨씬 �
 <strong>M5 Pro 24GB</strong>면 대역폭까지 307 GB/s라 체감이 확실히 낫습니다.</p>
 <p><strong>32~48GB — 무난한 선택</strong></p>
 <p>32GB면 22B까지, 48GB면 32B까지 여유롭습니다.
-<strong>대부분의 사람에게는 여기가 상한</strong>입니다.</p>
+<strong>70B를 쓸 계획이 없다면 여기서 멈춰도 됩니다.</strong></p>
 <p><strong>64GB 이상 — 70B를 노릴 때만</strong></p>
 <p>70B는 128GB에서야 여유롭습니다. 64GB는 경계선이라, 짧은 내용이면 빠듯하게 들어가고
 조금만 길어져도 넘쳐서 느려집니다.
@@ -296,18 +296,13 @@ M5 Pro · 24GB    16GB 까지 올라감,  307 GB/s   ← 더 작은데 훨씬 �
 <h3 id="인텔-맥은-어떤가요">인텔 맥은 어떤가요</h3>
 <p>통합 메모리 구조가 아니라서 이 글의 내용이 적용되지 않습니다.
 전용 GPU가 없는 모델이라면 CPU로만 돌아가 매우 느립니다.</p>
-<h2 id="정리">정리</h2>
-<ol>
-<li><strong>전체 메모리를 다 못 씁니다.</strong> 3분의 2에서 4분의 3쯤이 상한이라 64GB면 46GB 정도입니다</li>
-<li><strong>속도는 용량이 아니라 칩이 정합니다.</strong> M5 153, M5 Pro 307, M5 Max 460~614 GB/s</li>
-<li>14B까지면 <strong>24GB</strong>, 32B를 넘보면 <strong>48GB</strong>부터입니다</li>
-<li><strong>70B를 노릴 때만 128GB</strong>가 의미 있습니다. 아니면 돈 낭비입니다</li>
-<li><strong>나중에 못 늘립니다.</strong> 애매하면 한 단계 위가 안전합니다</li>
-<li>용량이 필요하면 맥, <strong>속도가 필요하면 그래픽카드</strong>입니다</li>
-</ol>
+<h2 id="주문-화면에서-막혔다면">주문 화면에서 막혔다면</h2>
+<p>메모리와 칩 중 하나만 올릴 돈이 있다면, 쓰려는 모델이 <strong>지금 고른 메모리에 들어가는지</strong>부터 보세요.
+안 들어가면 메모리를, 이미 들어가면 칩을 올립니다. 코딩 보조까지가 목표라면 24GB에서 멈춰도 되고,
+더 큰 모델을 쓸지 아직 모르겠다면 한 단계 위를 고르는 편이 낫습니다. 사고 나서는 메모리를 바꿀 수
+없기 때문입니다.</p>
 <p>그래픽카드 쪽 기준은
 <a href="/posts/ollama-minimum-spec.html">Ollama 최소 사양 정리</a>에 있습니다.</p>
-<p>수치가 실제 환경과 다르면 <a href="/contact.html">알려주세요</a>. 확인 후 갱신합니다.</p>
   </div>
 
   
