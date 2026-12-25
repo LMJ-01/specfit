@@ -25,7 +25,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"로컬 LLM 되는 노트북 고르기 — 이름이 같아도 VRAM이 다릅니다","description":"노트북 RTX 5070은 8GB 구성이 있고, 데스크톱 5070은 12GB입니다. 같은 이름인데 돌아가는 모델이 다릅니다. 노트북에서 확인해야 할 것을 정리했습니다.","datePublished":"2026-08-15","dateModified":"2026-11-26","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/local-llm-laptop-choose.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"로컬 LLM 되는 노트북 고르기 — 이름이 같아도 VRAM이 다릅니다","description":"노트북 RTX 5070은 8GB 구성이 있고, 데스크톱 5070은 12GB입니다. 같은 이름인데 돌아가는 모델이 다릅니다. 노트북에서 확인해야 할 것을 정리했습니다.","datePublished":"2026-08-15","dateModified":"2026-12-25","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/local-llm-laptop-choose.html","image":"https://specfit.kr/assets/og-default.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"노트북","item":"https://specfit.kr/laptop.html"},{"@type":"ListItem","position":3,"name":"로컬 LLM 되는 노트북 고르기 — 이름이 같아도 VRAM이 다릅니다","item":"https://specfit.kr/posts/local-llm-laptop-choose.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"노트북 RTX 5090이면 데스크톱 5090이랑 같나요","acceptedAnswer":{"@type":"Answer","text":"다릅니다. VRAM이 24GB 대 32GB이고, 사용하는 칩 자체가 다릅니다. 노트북 5090은 데스크톱 5080에 가까운 물건입니다."}},{"@type":"Question","name":"8GB 노트북으로 14B를 돌릴 수 있나요","acceptedAnswer":{"@type":"Answer","text":"돌아가긴 하지만 일부가 CPU로 넘어가 느려집니다. 모델 파일만 9GB라 컨텍스트를 줄여도 해결되지 않습니다. 8GB의 한계선에 자세히 적었습니다."}},{"@type":"Question","name":"외장 그래픽카드(eGPU)를 붙이면 되나요","acceptedAnswer":{"@type":"Answer","text":"VRAM 문제는 해결됩니다. 연결 대역폭 병목은 게임에서는 크지만 추론에서는 구조상 거의 안 탑니다 — 모델을 올린 뒤에는 연산이 카드 안에서 끝나기 때문입니다. 대신 박스 값이 따로 들어서, 합쳐 보면 데스크톱이 나오는 경우가 있습니다. 갈림 조건은 eGPU와 로컬 LLM에 정리했습니다."}},{"@type":"Question","name":"게이밍 노트북이 로컬 LLM에 유리한가요","acceptedAnswer":{"@type":"Answer","text":"유리합니다. VRAM이 크고 전력 제한이 덜하며 냉각이 낫습니다. 대신 무겁고 배터리가 짧습니다. 들고 다니는 빈도로 판단하세요. 자세한 갈림길은 게이밍 노트북 개발용으로 괜찮나에 정리했습니다."}},{"@type":"Question","name":"오래 돌리면 느려지는데 정상인가요","acceptedAnswer":{"@type":"Answer","text":"노트북은 열이 쌓이면 스스로 속도를 낮춥니다. 로컬 LLM은 몇 분씩 연속으로 도는 작업이라 이 구간에 가장 잘 걸립니다. 구조는 노트북 발열과 성능 저하에 있습니다."}},{"@type":"Question","name":"내장그래픽만 있는 노트북은요","acceptedAnswer":{"@type":"Answer","text":"로컬 LLM에는 적합하지 않습니다. 시스템 램을 나눠 쓰기 때문에 대역폭이 낮습니다. 이유는 CPU로 돌리면 얼마나 느린가에 있습니다."}}]}</script>
 </head>
@@ -70,14 +70,14 @@
     <h1>로컬 LLM 되는 노트북 고르기 — 이름이 같아도 VRAM이 다릅니다</h1>
     <p class="post-meta">
       <time datetime="2026-08-15">2026년 8월 15일</time>
-      <span class="updated">· 2026년 11월 26일 갱신</span>
+      <span class="updated">· 2026년 12월 25일 갱신</span>
     </p>
   </header>
 
   
 
   <div class="post-body">
-<p>노트북으로 로컬 LLM을 하려는 분들이 가장 많이 하는 실수가 있습니다.</p>
+<p>노트북으로 로컬 LLM을 하려는 분들이 자주 하는 착각이 있습니다.</p>
 <p><strong>&quot;RTX 5070 달린 노트북이면 데스크톱 5070이랑 비슷하겠지&quot;</strong></p>
 <p>아닙니다. <strong>VRAM부터 다릅니다.</strong></p>
 <h2 id="결론부터-같은-이름-다른-용량">결론부터 — 같은 이름, 다른 용량</h2>
@@ -297,16 +297,11 @@
 <p>로컬 LLM에는 적합하지 않습니다. 시스템 램을 나눠 쓰기 때문에
 대역폭이 낮습니다. 이유는
 <a href="/posts/local-llm-without-gpu.html">CPU로 돌리면 얼마나 느린가</a>에 있습니다.</p>
-<h2 id="정리">정리</h2>
-<ol>
-<li><strong>노트북 GPU는 이름이 같아도 VRAM이 다릅니다.</strong> 여섯 종 중 셋이 갈립니다</li>
-<li>노트북 5070은 <strong>8GB 구성과 12GB 구성</strong>이 있고, 데스크톱 5070은 12GB입니다</li>
-<li><strong>코딩 보조를 원하면 12GB부터</strong>입니다 — 5070 Ti, 또는 5070 의 12GB 구성</li>
-<li>VRAM 다음은 <strong>전력 제한</strong>입니다. 얇은 모델일수록 낮게 잡힙니다</li>
-<li><strong>큰 모델을 노트북에서 돌리려면 맥</strong> 말고는 선택지가 없습니다</li>
-<li>이동이 필요 없다면 <strong>데스크톱이 같은 예산에서 유리</strong>합니다</li>
-</ol>
-<p>스펙이 실제와 다르면 <a href="/contact.html">알려주세요</a>. 확인 후 갱신합니다.</p>
+<h2 id="결제-전에-한-번만-더">결제 전에 한 번만 더</h2>
+<p>상품 페이지에서 그래픽카드 이름 옆의 <strong>GB 숫자</strong>를 찾으세요. 없으면 판매자에게 &quot;그래픽카드
+메모리가 8GB인가요, 12GB인가요?&quot;라고 물으면 됩니다. 특히 RTX 5070 노트북은 두 가지가 같이
+팔리니 이 질문을 건너뛰지 마세요. 코딩 보조가 목적인데 8GB라는 답을 들었다면, 한 단계 위
+제품이나 데스크톱과 견줘 본 다음에 결정해도 늦지 않습니다.</p>
   </div>
 
   
