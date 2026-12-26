@@ -25,7 +25,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"미니PC로 개발, 되나요 — 정체는 눕혀 놓은 노트북입니다","description":"손바닥만 한 컴퓨터로 코딩이 되는지 궁금하실 겁니다. 됩니다 — 노트북으로 되는 만큼요. 미니PC의 속은 노트북이라, 판단 기준도 노트북과 같습니다. 사양표에서 확인할 것을 정리했습니다.","datePublished":"2026-08-26","dateModified":"2026-11-18","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/mini-pc-for-dev.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"미니PC로 개발, 되나요 — 정체는 눕혀 놓은 노트북입니다","description":"손바닥만 한 컴퓨터로 코딩이 되는지 궁금하실 겁니다. 됩니다 — 노트북으로 되는 만큼요. 미니PC의 속은 노트북이라, 판단 기준도 노트북과 같습니다. 사양표에서 확인할 것을 정리했습니다.","datePublished":"2026-08-26","dateModified":"2026-12-26","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/mini-pc-for-dev.html","image":"https://specfit.kr/assets/og-default.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"미니PC","item":"https://specfit.kr/minipc.html"},{"@type":"ListItem","position":3,"name":"미니PC로 개발, 되나요 — 정체는 눕혀 놓은 노트북입니다","item":"https://specfit.kr/posts/mini-pc-for-dev.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"노트북이 이미 있는데 미니PC를 또 살 이유가 있나요","acceptedAnswer":{"@type":"Answer","text":"책상에서만 쓸 두 번째 컴퓨터(서버·작업 분리)가 필요할 때입니다. 주력 컴퓨터를 고르는 문제라면 미니PC와 노트북 중 무엇을 살지부터 정리하는 것이 순서입니다."}},{"@type":"Question","name":"미니PC로 로컬 LLM을 돌리는 영상을 봤습니다","acceptedAnswer":{"@type":"Answer","text":"돌아가긴 합니다 — 문제는 어느 급의 미니PC냐이고, 사양표의 메모리 대역폭 한 줄로 판정됩니다. 저가형·일반형·통합메모리 급이 어떻게 갈리는지 미니PC 로컬 LLM 판정법에 계산법과 함께 정리했습니다."}},{"@type":"Question","name":"라즈베리파이 같은 것과는 다른가요","acceptedAnswer":{"@type":"Answer","text":"다릅니다. 라즈베리파이는 다른 칩 계열(ARM)의 학습·공작용 보드라 일반 프로그램 호환부터 다른 세계입니다. 이 글의 미니PC는 윈도우·리눅스가 그대로 도는 일반 컴퓨터입니다."}},{"@type":"Question","name":"사무실 PC로 회사에서 쓰는 건요","acceptedAnswer":{"@type":"Answer","text":"문서·웹 중심 업무에는 잘 맞습니다. 이 글은 개발 관점이라 램과 GPU를 따졌지만, 사무용은 그 두 걱정이 없는 자리입니다."}},{"@type":"Question","name":"중고 미니PC는요","acceptedAnswer":{"@type":"Answer","text":"노트북 중고와 같은 눈으로 보면 됩니다 — 중고 노트북에서 확인할 것 중 화면·배터리·키보드 항목이 빠지니 오히려 점검이 단순합니다. CPU 세대와 램 규격(DDR4냐 5냐)을 먼저 보세요."}}]}</script>
 </head>
@@ -70,7 +70,7 @@
     <h1>미니PC로 개발, 되나요 — 정체는 눕혀 놓은 노트북입니다</h1>
     <p class="post-meta">
       <time datetime="2026-08-26">2026년 8월 26일</time>
-      <span class="updated">· 2026년 11월 18일 갱신</span>
+      <span class="updated">· 2026년 12월 26일 갱신</span>
     </p>
   </header>
 
@@ -100,7 +100,7 @@
 <figcaption>미니PC는 노트북용 CPU를 쓰는 구조라 노트북 기준이 그대로 적용됩니다. CPU·램으로 하는 웹·백엔드·도커 개발은 되고(도커·안드로이드는 32GB), 외장 그래픽카드가 필요한 로컬 LLM·게임·영상은 막히며, 전기를 적게 먹고 조용해 상시 가동 서버로는 오히려 유리합니다. 사기 전에는 CPU 모델명 끝 글자와 SO-DIMM 슬롯 표기를 확인합니다.</figcaption>
 </figure>
 <h2 id="정체부터-이름은-데스크톱-속은-노트북">정체부터 — 이름은 데스크톱, 속은 노트북</h2>
-<p>미니PC 대부분은 <strong>노트북용(모바일) CPU</strong>를 씁니다. 작은 통에 넣으려면
+<p>미니PC는 대개 <strong>노트북용(모바일) CPU</strong>를 씁니다. 작은 통에 넣으려면
 발열이 적어야 하고, 발열이 적은 칩은 노트북 칩이니까요. 화면과
 배터리를 떼고 눕혀 놓은 노트북이라고 보면 구조가 정확합니다.</p>
 <p>그래서 이 사이트의 <a href="/laptop.html">노트북 글들</a>이 그대로 적용됩니다.
@@ -306,21 +306,14 @@ GPU를 따졌지만, 사무용은 그 두 걱정이 없는 자리입니다.</p>
 것</a> 중 화면·배터리·키보드 항목이 빠지니
 오히려 점검이 단순합니다. CPU 세대와 램 규격(DDR4냐 5냐)을 먼저
 보세요.</p>
-<h2 id="정리">정리</h2>
-<ol>
-<li><strong>미니PC = 화면·배터리 뗀 노트북</strong>입니다. 판단 기준을 노트북
-글에서 그대로 가져오면 됩니다</li>
-<li>개발은 CPU·램 작업이라 <strong>됩니다</strong> — 도커·안드로이드면 32GB,
-램 슬롯(SO-DIMM) 여부를 사양표에서 확인하세요</li>
-<li><strong>외장 GPU가 없습니다.</strong> 로컬 LLM·게임의 한계가 노트북과 같고,
-저가형(N 계열)은 메모리 채널이 하나라 더 좁습니다</li>
-<li><strong>상시 가동(개발 서버·홈서버)이 미니PC의 제일 좋은 자리</strong>입니다 —
-전기·소음·자리 전부에서요</li>
-<li>사양표 확인 네 줄 — <strong>CPU 세그먼트 · 램 슬롯 · M.2 슬롯 · 단자</strong></li>
-</ol>
+<h2 id="지금-고르는-중이라면">지금 고르는 중이라면</h2>
+<p>장바구니에 담기 전에 두 가지만 스스로 답해 보세요. <strong>&quot;이 컴퓨터로 게임이나 로컬 LLM도 할
+건가?&quot;</strong> 그렇다면 미니PC보다 그래픽카드가 들어가는 컴퓨터가 맞습니다. <strong>&quot;도커나 안드로이드
+개발을 할 건가?&quot;</strong> 그렇다면 처음부터 램 32GB를 고르거나, 나중에 꽂을 수 있는 램 슬롯이 있는
+제품을 고르세요. 둘 다 아니라면 16GB 제품으로 시작해도 크게 아쉽지 않습니다. 켜 두는 서버로 쓸
+생각이라면 오히려 미니PC부터 보는 것이 맞습니다.</p>
 <p>노트북과 저울질 중이라면 <a href="/posts/mini-pc-vs-laptop.html">미니PC vs 노트북</a>이
 그 갈림길을 다룹니다.</p>
-<p>실제와 다르게 동작하면 <a href="/contact.html">알려주세요</a>. 확인 후 갱신합니다.</p>
   </div>
 
   
