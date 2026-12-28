@@ -25,7 +25,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"메인보드 빨간불(CPU·DRAM·VGA·BOOT)이 켜진 채 멈출 때 — 어느 불에서 멈췄는지가 답입니다","description":"부팅이 안 되는데 메인보드 구석의 작은 불(CPU·DRAM·VGA·BOOT) 하나가 켜진 채 멈춰 있다면, 그 불은 고장 경보가 아니라 \"여기서 막혔다\"는 위치 표시입니다. 네 불이 켜지는 순서와 각 불이 뜻하는 갈래, 불별로 먼저 볼 것 순서를 정리했습니다.","datePublished":"2026-10-01","dateModified":"2026-12-02","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/motherboard-debug-led.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"메인보드 빨간불(CPU·DRAM·VGA·BOOT)이 켜진 채 멈출 때 — 어느 불에서 멈췄는지가 답입니다","description":"부팅이 안 되는데 메인보드 구석의 작은 불(CPU·DRAM·VGA·BOOT) 하나가 켜진 채 멈춰 있다면, 그 불은 고장 경보가 아니라 \"여기서 막혔다\"는 위치 표시입니다. 네 불이 켜지는 순서와 각 불이 뜻하는 갈래, 불별로 먼저 볼 것 순서를 정리했습니다.","datePublished":"2026-10-01","dateModified":"2026-12-28","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/motherboard-debug-led.html","image":"https://specfit.kr/assets/og-default.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"본체","item":"https://specfit.kr/desktop.html"},{"@type":"ListItem","position":3,"name":"메인보드 빨간불(CPU·DRAM·VGA·BOOT)이 켜진 채 멈출 때 — 어느 불에서 멈췄는지가 답입니다","item":"https://specfit.kr/posts/motherboard-debug-led.html"}]}</script>
 </head>
 <body class="is-post">
@@ -69,7 +69,7 @@
     <h1>메인보드 빨간불(CPU·DRAM·VGA·BOOT)이 켜진 채 멈출 때 — 어느 불에서 멈췄는지가 답입니다</h1>
     <p class="post-meta">
       <time datetime="2026-10-01">2026년 10월 1일</time>
-      <span class="updated">· 2026년 12월 2일 갱신</span>
+      <span class="updated">· 2026년 12월 28일 갱신</span>
     </p>
   </header>
 
@@ -107,13 +107,13 @@
 <p>아래에서 부품을 빼고 꽂거나 배터리를 만지는 단계는 전부 <strong>끄고 전원
 케이블을 뽑은 뒤</strong>, 케이스 금속을 짚어 <a href="/posts/pc-static-shock.html">몸의 정전기를 비우고</a>
 시작합니다.</p>
-<h2 id="dram-불에서-멈춤-가장-흔한-자리">DRAM 불에서 멈춤 — 가장 흔한 자리</h2>
-<p>게시판 질문의 다수가 여기입니다. 첫 조립 직후, 램을 추가하거나 바꾼
+<h2 id="dram-불에서-멈춤-램을-만진-뒤라면-여기">DRAM 불에서 멈춤 — 램을 만진 뒤라면 여기</h2>
+<p>게시판에서 자주 보이는 자리입니다. 첫 조립 직후, 램을 추가하거나 바꾼
 직후, 그리고 <strong>램 오버클럭(XMP/EXPO) 설정을 건 직후</strong>가 단골 정황이고
 — 용의자는 순서대로 이렇습니다.</p>
 <ol>
-<li><strong>장착·접촉</strong> — 램이 끝까지 안 들어가 걸쇠가 덜 잠긴 경우가 제일
-흔합니다. 빼서 다시, 딸깍 소리가 양쪽에서 날 때까지 꽂습니다(처음에
+<li><strong>장착·접촉</strong> — 램이 끝까지 안 들어가 걸쇠가 덜 잠긴 경우가
+많습니다. 빼서 다시, 딸깍 소리가 양쪽에서 날 때까지 꽂습니다(처음에
 방향을 거꾸로 밀어 넣었다면 <a href="/posts/ram-inserted-backwards.html">그 경우의 확인</a>부터)</li>
 <li><strong>한 장씩</strong> — 두 장 이상이면 한 장만 꽂아 켜 보고, 그 한 장을
 다른 슬롯으로 옮겨 봅니다. 램 한 장이 불량인지, 슬롯 하나가
@@ -178,20 +178,16 @@ F1을 기다리는 건 부팅 점검이 아니라 <a href="/posts/cpu-fan-error-
 나는 보드는 같은 정보의 소리판입니다 — <a href="/posts/boot-beep-once.html">켤 때 삐 한 번</a>
 은 그 소리판의 &quot;전부 통과&quot; 보고이고요</li>
 </ul>
-<h2 id="정리">정리</h2>
-<ol>
-<li>메인보드의 작은 불은 <strong>경보가 아니라 위치 표시</strong> — 켜졌다
-꺼지는 건 정상, <strong>남아 있는 불</strong>이 멈춘 단계입니다</li>
-<li><strong>DRAM</strong> — 재장착 → 한 장씩·슬롯 바꿔 → CMOS 클리어 → 호환</li>
-<li><strong>CPU</strong> — 보조 전원선 → 장착 → 바이오스 지원 여부</li>
-<li><strong>VGA</strong> — 카드 보조 전원 → 장착 → 내장그래픽으로 격리</li>
-<li><strong>BOOT</strong> — 부품은 통과, 부팅 장치·순서·윈도우 쪽입니다</li>
-</ol>
+<h2 id="불을-봤다면-사진부터-찍어-두세요">불을 봤다면 사진부터 찍어 두세요</h2>
+<p>컴퓨터를 켜고 <strong>1분쯤 기다린 뒤</strong>, 켜진 채 남아 있는 불과 그 옆 글자를 휴대폰으로 찍습니다. 켜져 있는
+동안에는 안에 손을 넣지 말고 눈으로만 보세요. 사진에 찍힌 글자가 이 글에서 읽을 자리입니다. DRAM이면
+램, CPU면 보조 전원선, VGA면 그래픽카드, BOOT면 저장장치부터 봅니다. 하나를 바꿔 볼 때마다 다시 켜서
+<strong>불이 다른 글자로 옮겨 갔는지</strong> 확인하세요. 옮겨 갔다면 앞의 문제는 풀린 것입니다. 직접 만지기
+부담스러우면 그 사진을 그대로 수리점에 보여 주면 됩니다. &quot;화면이 안 나와요&quot;보다 훨씬 빨리 통합니다.</p>
 <p>같은 &quot;불빛 읽기&quot; 이웃 — <a href="/posts/pc-power-led-blinking.html">본체 전원 LED 깜빡임</a> ·
 <a href="/posts/ram-not-detected.html">램이 절반만 인식될 때</a> ·
 <a href="/posts/pc-boot-no-display.html">팬은 도는데 화면이 안 나올 때</a>와
 이어집니다.</p>
-<p>기준이나 동작이 실제와 다르면 <a href="/contact.html">알려주세요</a>. 확인 후 갱신합니다.</p>
   </div>
 
   
