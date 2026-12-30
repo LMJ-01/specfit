@@ -25,7 +25,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9784398608515061" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSZHNTLEJ0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DSZHNTLEJ0')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"양자화 Q4 Q5 Q8 — 올리면 뭐가 좋아지나","description":"Q8이 Q4보다 용량을 73% 더 씁니다. 그 대가로 얻는 게 무엇인지, 같은 VRAM이라면 어느 쪽이 나은지 실측 용량으로 계산했습니다.","datePublished":"2026-08-15","dateModified":"2026-10-07","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/quantization-q4-q5-q8.html","image":"https://specfit.kr/assets/og-default.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"양자화 Q4 Q5 Q8 — 올리면 뭐가 좋아지나","description":"Q8이 Q4보다 용량을 73% 더 씁니다. 그 대가로 얻는 게 무엇인지, 같은 VRAM이라면 어느 쪽이 나은지 실측 용량으로 계산했습니다.","datePublished":"2026-08-15","dateModified":"2026-12-31","author":{"@type":"Person","name":"MJ","url":"https://specfit.kr/about.html"},"publisher":{"@type":"Organization","name":"스펙핏"},"mainEntityOfPage":"https://specfit.kr/posts/quantization-q4-q5-q8.html","image":"https://specfit.kr/assets/og-default.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://specfit.kr/"},{"@type":"ListItem","position":2,"name":"GPU","item":"https://specfit.kr/gpu.html"},{"@type":"ListItem","position":3,"name":"양자화 Q4 Q5 Q8 — 올리면 뭐가 좋아지나","item":"https://specfit.kr/posts/quantization-q4-q5-q8.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ollama에서 기본으로 받으면 뭐가 오나요","acceptedAnswer":{"@type":"Answer","text":"대개 Q4 계열이 기본입니다. 태그를 붙이지 않으면 기본값이 받아집니다. 크기를 정확히 알고 싶다면 태그를 직접 지정하세요."}},{"@type":"Question","name":"K_M, K_S 같은 건 뭔가요","acceptedAnswer":{"@type":"Answer","text":"같은 Q4 안에서도 세부 방식이 나뉜 것입니다. K_M 이 무난한 선택으로 널리 쓰입니다. 처음에는 신경 쓰지 않으셔도 됩니다."}},{"@type":"Question","name":"Q4로 받았는데 파일 크기가 표와 다릅니다","acceptedAnswer":{"@type":"Answer","text":"배포판마다 조금씩 다릅니다. 위 수치는 대표 모델 9종의 평균이라 개별 모델은 ±10% 정도 차이날 수 있습니다. 정확한 값은 ollama.com 의 해당 모델 페이지에서 확인하세요."}},{"@type":"Question","name":"양자화하면 한국어가 나빠지나요","acceptedAnswer":{"@type":"Answer","text":"양자화는 언어를 가리지 않고 전체 정밀도를 낮춥니다. 다만 원래 한국어가 약한 모델은 양자화 후 더 티가 날 수 있습니다. 모델 종류를 먼저 고르시는 편이 낫습니다."}},{"@type":"Question","name":"32B를 Q8로 쓰려면 어떤 카드가 필요한가요","acceptedAnswer":{"@type":"Answer","text":"32B Q8이면 약 36.9GB입니다. 개인용 그래픽카드로는 불가능합니다. 맥 통합메모리 64GB 이상이라면 가능합니다 — 맥 통합메모리 글을 참고하세요."}}]}</script>
 </head>
@@ -70,7 +70,7 @@
     <h1>양자화 Q4 Q5 Q8 — 올리면 뭐가 좋아지나</h1>
     <p class="post-meta">
       <time datetime="2026-08-15">2026년 8월 15일</time>
-      <span class="updated">· 2026년 10월 7일 갱신</span>
+      <span class="updated">· 2026년 12월 31일 갱신</span>
     </p>
   </header>
 
@@ -96,7 +96,7 @@
 <tr><td>Q8</td><td>1.09 GB</td><td><strong>+73%</strong></td></tr>
 </tbody>
 </table></div>
-<p><strong>Q8은 Q4보다 73% 더 씁니다.</strong> 거의 두 배에 가깝습니다.</p>
+<p><strong>Q8은 Q4보다 73% 더 씁니다.</strong> 1.7배가 넘습니다.</p>
 <p>14B 모델로 환산하면 이렇습니다.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>양자화</th><th>14B 필요 메모리</th><th>여유롭게 돌리려면</th></tr></thead>
@@ -293,17 +293,14 @@ Q5로만 올려도 12.1GB가 되어 <strong>12GB를 아예 넘깁니다.</strong
 <p>32B Q8이면 약 36.9GB입니다. <strong>개인용 그래픽카드로는 불가능합니다.</strong>
 맥 통합메모리 64GB 이상이라면 가능합니다 —
 <a href="/posts/mac-unified-memory-local-llm.html">맥 통합메모리 글</a>을 참고하세요.</p>
-<h2 id="정리">정리</h2>
-<ol>
-<li><strong>Q8은 Q4보다 용량을 73% 더 씁니다.</strong> 거의 두 배입니다</li>
-<li>같은 14B라도 <strong>Q4는 12GB, Q8은 24GB 이상</strong>이 필요합니다</li>
-<li><strong>같은 VRAM이면 &quot;큰 모델 + Q4&quot;가 대체로 낫습니다</strong></li>
-<li><strong>Q4 아래로는 내려가지 마세요.</strong> 품질 저하가 체감됩니다</li>
-<li>Q5·Q8은 <strong>VRAM이 남을 때만</strong> 고려하세요</li>
-</ol>
+<h2 id="받기-전에-1분-받은-뒤에-1분">받기 전에 1분, 받은 뒤에 1분</h2>
+<p><strong>받기 전에</strong> 작업 관리자(Ctrl + Shift + Esc)의 <strong>성능 → GPU</strong>에서 <strong>전용 GPU 메모리</strong> 숫자를 봅니다. <code>ollama.com</code>의 모델
+페이지에 적힌 파일 크기가 그 숫자보다 <strong>2GB쯤 작으면</strong> 받아 볼 만합니다. 대화를 길게 이어 갈수록 더 쓰니 딱 맞는 것은
+피하세요. <strong>받은 뒤에는</strong> 질문을 하나 던져 놓고 다른 창에서 <code>ollama ps</code>를 칩니다. 처리하는 곳이 GPU 100%로 나오면 다
+들어간 것이고, CPU가 섞여 나오면 넘친 것입니다. 넘쳤다면 설정을 만지기보다 한 단계 작은 모델을 Q4로 다시 받는 편이
+빠릅니다.</p>
 <p>VRAM 용량별 전체 표는 <a href="/posts/ollama-minimum-spec.html">Ollama 최소 사양 정리</a>에,
 8GB에서의 실전 요령은 <a href="/posts/vram-8gb-tips.html">8GB 활용법</a>에 있습니다.</p>
-<p>실제 사용 결과가 다르면 <a href="/contact.html">알려주세요</a>. 확인 후 갱신합니다.</p>
   </div>
 
   
